@@ -1,0 +1,4 @@
+*.exe
+*.out
+*.jsonl
+honeypot-alert-server
